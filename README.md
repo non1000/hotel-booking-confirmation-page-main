@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hotel Booking Confirmation Page
 
 A booking confirmation page for a French guesthouse, built as a [Frontend Mentor](https://www.frontendmentor.io) challenge. It shows a receipt and a welcome card from the host, plus three info blocks for arrival, Wi-Fi and breakfast.
@@ -37,3 +38,4 @@ I built this to practice recreating a more detailed design than my earlier proje
 Nwobi Chinonso, [GitHub](https://github.com/non1000)
 
 Challenge by [Frontend Mentor](https://www.frontendmentor.io?ref=challenge).
+=======

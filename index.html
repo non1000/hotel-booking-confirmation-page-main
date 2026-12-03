@@ -4,14 +4,45 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
-    <link rel="shortcut icon" href="assets/images/favicon-32x32.png" type="image/x-icon">
+    <link
+      rel="shortcut icon"
+      href="assets/images/favicon-32x32.png"
+      type="image/x-icon"
+    />
     <title>hotel-booking-confirmation-page-main</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <div class="side-square">
+      <img src="./assets/images/logo.svg" alt="logo">
+      <hr>
+      <nav>
+        <a href=""><img src="./assets/images/icon-bed.svg" alt="Bed">Your stay</a>
+        <a href=""><img src="./assets/images/icon-house.svg" alt="house">The house</a>
+        <a href=""><img src="./assets/images/icon-pin.svg" alt="Location-tag">Around town</a>
+        <a href=""><img src="./assets/images/icon-breakfast-outline.svg" alt="Bell">Breakfast</a>
+        <a href=""><img src="./assets/images/icon-mail.svg" alt="Envelope">Messages</a>
+      </nav>
+      <div class="weather">
+        <p class="DMmono">TODAY IN CASSIS</p>
+        <p class="Fraunces Temp">27°</p>
+        <p class="DMmono">Sunny · light breeze</p>
+      </div>
+      <hr>
+      <div class="DMmono">
+        <p>EST. 1987</p>
+        <p>MAISON SOLEIL · 12 RUE DES</p>
+        <p>OLIVIERS · CASSIS</p>
+        <p>© 2026 MAISON SOLIEL</p>
+      </div>
+
+    </div>
     <div class="main-square">
       <div class="very-top space-btw">
         <div class="top-left">
@@ -38,26 +69,27 @@
             </div>
             <div class="DMmono">
               <p>No MS-2026</p>
-              <p>0421-AH</p>
+              <p>.       0421-AH</p>
             </div>
           </div>
-          <hr />
-          <div class="space-btw checking">
+          <hr class="receipt-line">
+          <div class="checking">
             <div class="check-in">
               <p class="DMmono">CHECK IN</p>
               <h2 class="Fraunces">25 Apr</h2>
-              <p class="DMsans">Saturday · 15:00</p>
+              <p class="DMmono">Saturday · 15:00</p>
             </div>
             <div class="check-out">
               <p class="DMmono">CHECK OUT</p>
               <h2 class="Fraunces">29 Apr</h2>
-              <p class="DMsans">Wednesday · 11:00</p>
+              <p class="DMmono">Wednesday · 11:00</p>
             </div>
           </div>
-          <div class="space-btw DMsans">
+          <hr class="receipt-line">
+          <div class="space-btw DMsans cost">
             <div>
               <p>Room · La Garrigue × 4 nights</p>
-              <p>BREAKFAST × 2 guests</p>
+              <p>Breakfast × 2 guests</p>
               <p>Tourist tax</p>
             </div>
             <div>
@@ -69,7 +101,7 @@
           <hr />
           <div class="space-btw">
             <h6 class="DMmono">TOTAL PAID</h6>
-            <h2 class="Fraunces">€730.40</h2>
+            <h2 class="Fraunces total-cost">€730.40</h2>
           </div>
           <div class="space-btw DMmono">
             <p>PAID · WISE · GBP</p>
@@ -78,28 +110,25 @@
         </div>
 
         <div class="welcome-card">
-          <hr>
+          <hr />
           <div class="space-btw DMmono welcome-title">
             <p>WELCOME CARD</p>
             <img src="assets/images/icon-sun.svg" alt="sun" />
           </div>
-          <p class="Fraunces"><i>A note from your host,
-
-
-          </i></p>
-          <h1 class="Fraunces">Margaux</h1>
-          <p class="DMsans">
+          <p class="Fraunces"><i>A note from your host, </i></p>
+          <h1 class="Fraunces host"><i>Margaux</i></h1>
+          <p class="DMsans thanks">
             We're so glad you're coming. The shutters will be open, the lemonade
-            cold. and the cat - Poivre - pretending not to notice
+            cold. and the cat - Poivre - pretending not to notice you
           </p>
-          <p class="DMmono">ROOM</p>
+          <h6 class="DMmono">ROOM</h6>
           <h3 class="Fraunces">La Garrigue</h3>
         </div>
       </div>
 
       <div class="middle-thing">
         <img src="assets/images/icon-sparkle.svg" alt="diamond" />
-        <p>HOVER TO FAN</p>
+        <p class="DMmono">HOVER TO FAN</p>
         <img src="assets/images/icon-sparkle.svg" alt="diamond" />
       </div>
 
@@ -130,13 +159,13 @@
           <h2>Le Soleil · Guest</h2>
           <p class="subsection-intro">Password below</p>
           <div class="space-btw wifi-stuff">
-            <p class=" DMmono">NETWORK</p>
-            <p class="DMsans">Le Soleil Guest</p>
+            <h6 class="DMmono">NETWORK</h6>
+            <h6 class="DMsans">Le Soleil · Guest</h6>
           </div>
           <div class="space-btw wifi-stuff">
-            <p class="DMmono">PASSWORD</p>
+            <h6 class="DMmono">PASSWORD</h6>
             <div style="display: flex">
-              <p class="DMsans">soleil-2026</p>
+              <h6 class="DMsans">soleil-2026</h6>
               <button class="DMmono">COPY</button>
             </div>
           </div>
@@ -144,10 +173,7 @@
         <div class="block">
           <div class="space-btw title-thing3 subsection">
             <div class="space-btw">
-              <img
-                src="assets/images/icon-breakfast.svg"
-                alt="breakfast-pan"
-              />
+              <img src="assets/images/icon-breakfast.svg" alt="breakfast-pan" />
               <h4>BREAKFAST</h4>
             </div>
             <h3>03</h3>
@@ -160,11 +186,11 @@
           </p>
         </div>
       </div>
+      <footer class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a
+        >. Coded by <a href="https://github.com/non1000">Nwobi Chinonso</a>.
+      </footer>
     </div>
-    <footer class="attribution">
-      Challenge by
-      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
-      Coded by <a href="https://github.com/non1000">Nwobi Chinonso</a>.
-    </footer>
   </body>
 </html>

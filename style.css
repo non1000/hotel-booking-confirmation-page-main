@@ -7,16 +7,58 @@ h1, h2, h3, h4 {
   font: "Fraunces", light;
 }
 body{
-    background-color: aliceblue;
+    display: flex;
+    background-color: hsl(35, 60%, 96%);
 }
 .space-btw{
     display: flex;
     justify-content: space-between;
 }
+.side-square{
+    width: 25vw;
+    border-right: 1px solid hsl(36, 22%, 86%);
+    padding: 15px;
+}
+nav{
+    display: flex;
+    flex-direction: column;
+}
+.side-square hr{
+    margin: 15px 0;
+    color: hsl(36, 22%, 86%);
+}
+
+nav a{
+    display: flex;
+    padding:   8px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: hsl(32, 20%, 29%);
+    font-family: "DM Sans";
+}
+nav a img{
+    padding: 0 10px 0 0;
+    stroke: hsl(32, 20%, 29%);
+}
+nav a:hover{
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(33, 15%, 15%);
+}
+.weather{
+    margin-top: 35vh;
+    border-radius: 10px;
+    background-color: hsl(44, 84%, 75%);
+    padding: 0 10px 6px;
+}
+.weather p{
+    padding-top: 6px;
+}
+.weather .Temp{
+    font-size: 25px;
+}
 .main-square{
     background-color: hsl(35, 60%, 96%);
-    margin: 60px;
-    padding-bottom: 40px;
+    margin: 10px;
 }
 .very-top{
     display: flex;
@@ -54,9 +96,7 @@ body{
     color: hsl(15, 69%, 37%);
     padding-left: 5px;
 }
-.welcome-card i{
-    color: hsl(42, 83%, 58%);
-}
+
 .print-receipt{
     border-width: 1px;
     background-color: hsl(35, 60%, 96%);
@@ -80,21 +120,41 @@ body{
     box-shadow: 0 20px 40px rgba(0,0,0,0.15);
 }
 .receipt{
-    background-color: white;
+    background-color: hsl(40, 60%, 98%);
     transform: rotate(-6deg);
 }
 .receipt *{
     margin-bottom: 4px;
 }
+.receipt-line{
+    color: hsl(36, 22%, 86%);
+}
+.receipt hr{
+    margin-bottom: 10px;
+}
 .checking *{
     text-align: center;
+}
+.checking{
+    display: flex;
+    justify-content: space-evenly;
 }
 .check-out{
     justify-content: center;
 }
+.cost{
+    font-size: 10px;
+}
+.cost *{
+    margin-bottom: 7px;
+}
+.total-cost{
+    margin-bottom: 10px;
+}
 .welcome-title p{
     margin-top: 10px;
 }
+
 .welcome-card hr{
     border:1.4px hsl(22, 72%, 56%) dashed;
     margin-bottom: 8px;
@@ -108,8 +168,22 @@ body{
     color: hsl(35, 60%, 96%);
     margin-top: 15px;
 }
+.thanks{
+    font-size: 11.5px;
+}
+.welcome-card p i{
+    color: hsl(42, 83%, 58%);
+}
+.welcome-card h6{
+    color: hsl(35, 60%, 96%);
+    margin: 55px 0 10px 0;
+    font-weight: 100;
+}
 .welcome-card h1, h3{
     color: hsl(35, 60%, 96%);
+}
+.receipt h3{
+    color: hsl(33, 15%, 15%);
 }
 .space:hover .receipt {
     transform: rotate(-10deg) translateX(-30px);
@@ -127,24 +201,30 @@ body{
 }
 .extra{
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
 }
 .block{
-    width: 350px;
-    background-color: white;
+    background-color: hsl(0, 0%, 100%);
     margin: 10px;
     border-radius: 15px;
     padding-bottom: 15px;
+    width: 300px;
+    border: 1px hsl(36, 22%, 86%) solid;
 }
 .block p{
     margin: 8px 15px 0 15px;
+    font-size: 12px;
 }
 .block h2{
     margin: 10px 15px 0 15px;
+    font-family: "Fraunces";
+    font-weight: 400;
+    font-size: 20px;
 }
 
 .subsection{
     margin: 15px;
+    align-items: center;
 }
 .subsection h4{
     font-family: "DM Mono";
@@ -166,24 +246,42 @@ body{
     font-family: "DM Sans";
     font-size: smaller;
     color: hsl(32, 13%, 47%);
-
 }
 .wifi-stuff{
     background-color: hsl(60, 2%, 88%);
     border-radius: 8px;
     border-width: 5px;
     border-color: white;
-    margin: 2px 10px 0 10px;
-
+    margin: 4px 10px 0 10px;
+    padding: 7px;
+    align-items: center;
 }
-
-.title-thing1{
+.wifi-stuff .DMmono{
+    font-weight: 200;
+    font-size: 10px;
+}
+.wifi-stuff .DMsans{
+    font-weight: 400;
+}
+.wifi-stuff button{
+    font-size: 9px;
+    margin-left: 5px;
+    background-color: hsl(60, 2%, 88%);
+    border-radius: 7px;
+    border: 1px solid hsl(33, 17%, 41%);
+    padding: 1px 3px;
+    color: hsl(33, 17%, 41%);
+}
+.subsection h3{
+    font-weight: 400;
+}
+.title-thing1,.title-thing1 h3{
     color: hsl(15, 69%, 37%);
 }
-.title-thing2{
+.title-thing2,.title-thing2 h3{
     color: hsl(230, 49%, 56%);
 }
-.title-thing3{
+.title-thing3,.title-thing3 h3{
     color: hsl(340, 48%, 52%);
 }
 
@@ -192,6 +290,7 @@ body{
     margin-right: 8px;
     padding: 5px;
 }
+
 .title-thing1 img{
     background-color: hsl(15, 69%, 37%);
 }
