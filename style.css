@@ -8,12 +8,15 @@ h1, h2, h3, h4 {
 body{
     display: flex;
     background-color: hsl(35, 60%, 96%);
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
 }
 .space-btw{
     display: flex;
     justify-content: space-between;
 }
-.side-square{
+.menu{
     width: 25vw;
     border-right: 1px solid hsl(36, 22%, 86%);
     padding: 15px;
@@ -22,7 +25,7 @@ nav{
     display: flex;
     flex-direction: column;
 }
-.side-square hr{
+.menu hr{
     margin: 15px 0;
     color: hsl(36, 22%, 86%);
 }
@@ -55,16 +58,37 @@ nav a:hover{
 .weather .Temp{
     font-size: 25px;
 }
+.trademark{
+    font-family: "DM Mono";
+    font-size: 0.5rem;
+    color: hsl(32, 20%, 29%);
+}
+.street{
+    margin: 5px 0;
+}
 .main-square{
     background-color: hsl(35, 60%, 96%);
     margin: 10px;
 }
+.name{
+    display: flex;
+}
+.name *{
+        font-weight: 500;
+
+}
 .very-top{
     display: flex;
+    margin: 15px 0;
+}
+.state{
+    font-family: "DM Mono";
+    font-size: 0.6rem;
+    color: hsl(32, 20%, 29%);
 }
 .DMmono{
     font-family: "DM Mono";
-    font-size: x-small;
+    font-size: 0.5rem;
     color: hsl(32, 20%, 29%);
 }
 .DMsans{
@@ -74,6 +98,15 @@ nav a:hover{
     font-family: "Fraunces";
     font-weight: 400; 
 }
+.logo{
+    display:none;
+}
+.logo button{
+    border: 1px solid hsl(36, 22%, 86%);
+    padding: 5px;
+    background-color: hsl(35, 60%, 96%);
+    border-radius: 5px;
+}
 .top-left{
     margin: 15px 15px 5px 25px;
 }
@@ -82,13 +115,12 @@ nav a:hover{
     margin-top: 2%;
     margin-right: 20px;
 }
-.top-buttons *{
+.top-buttons button{
     height: 20px;
     width: 85px;
     border-radius: 20px;
     font-size: 9px;
     font-weight: 800;
-    margin-right: 10px;
     font-family: "DM Sans";
 }
 .top-left i{
@@ -99,18 +131,21 @@ nav a:hover{
 .print-receipt{
     border-width: 1px;
     background-color: hsl(35, 60%, 96%);
-    border-color: hsl(33, 17%, 41%);
+    border-color: hsl(36, 22%, 86%);
+    margin-right: 10px;
+
 }
 .calendar{
     border: 0;
     background-color: hsl(33, 22%, 20%);
     color: white;
+    margin-right: 10px;
 }
-.space{
+.cards{
     display: flex;
     justify-content: center;
 }
-.space .welcome-card,.receipt{
+.cards .welcome-card,.receipt{
     width: 300px;
     height: 300px;
     padding: 20px 20px 20px 20px;
@@ -120,7 +155,7 @@ nav a:hover{
 }
 .receipt{
     background-color: hsl(40, 60%, 98%);
-    transform: rotate(-6deg);
+    transform: rotate(-4deg);
 }
 .receipt *{
     margin-bottom: 4px;
@@ -130,6 +165,9 @@ nav a:hover{
 }
 .receipt hr{
     margin-bottom: 10px;
+}
+.check-out .DMsans, .check-in .DMsans{
+    font-size: 0.6rem;
 }
 .checking *{
     text-align: center;
@@ -207,12 +245,8 @@ nav a:hover{
     margin: 10px;
     border-radius: 15px;
     padding-bottom: 15px;
-    width: 300px;
+    width: 60%;
     border: 1px hsl(36, 22%, 86%) solid;
-}
-.block p{
-    margin: 8px 15px 0 15px;
-    font-size: 12px;
 }
 .block h2{
     margin: 10px 15px 0 15px;
@@ -232,19 +266,20 @@ nav a:hover{
 }
 .subsection h3{
     font-family: "Fraunces";
-    font-weight: light;
     font-size: larger;
     margin-top: 6px;
 }
-
 .subsection-paragraph{
     font-family: "DM Sans";
-    font-size: small;
+    margin: 0 15px 0 15px;
+    font-size: 0.8rem;
+    color: hsl(32, 20%, 29%);
 }
 .subsection-intro{
     font-family: "DM Sans";
-    font-size: smaller;
-    color: hsl(32, 13%, 47%);
+    color: hsl(33, 17%, 41%);
+    margin: 8px 15px 14px 15px;
+    font-size: 0.8rem;
 }
 .wifi-stuff{
     background-color: hsl(60, 2%, 88%);
@@ -298,4 +333,70 @@ nav a:hover{
 }
 .title-thing3 img{
     background-color: hsl(340, 48%, 52%);
+}
+
+@media (max-width: 600px){
+    body{
+        display: block;
+    }
+    .logo{
+        display: flex;
+        border-bottom: 1px solid hsl(36, 22%, 86%);
+        padding: 15px 0;
+        align-items: center;
+    }
+    .state{
+        font-size: 0.7rem;
+    }
+    .menu{
+        display: none;
+    }
+    .name{
+        font-size: 1.4rem;
+    }
+    .very-top{
+        display: block;
+    }
+    .top-buttons{
+        display: flex;
+        justify-content: space-around;
+        width: 90%;
+        gap: 20px;
+        margin: 0 0 0 25px;
+        align-items: center;
+    }
+    .top-buttons button{
+        width: 100%;
+        margin: 5px 0 50px 0;
+        height: 30px;
+    }
+    .cards{
+        flex-direction: column-reverse;
+    }
+    .welcome-card{
+        margin-left: 0;
+    }
+    .middle-thing{
+        display: none;
+        margin:15px 0 30px 0;
+    }
+    .extra{
+        margin-top: 50px;
+        flex-direction: column;
+    }
+    .block{
+        width: 95%;
+    }
+    .subsection h3{
+        font-size: 1.5rem;
+    }
+    .subsection-intro{
+        font-size: 0.65rem;
+    }
+    .block p{
+        font-size: 0.9rem;
+    }
+    footer{
+        font-size: 15px;
+    }
 }
